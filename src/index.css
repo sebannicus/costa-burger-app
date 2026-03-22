@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  min-height: 100dvh;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Epilogue', sans-serif;
+  font-weight: 900;
+}
+
+.halftone {
+  background-image: radial-gradient(#382e00 1px, transparent 1px);
+  background-size: 8px 8px;
+  opacity: 0.1;
+}
+
+.comic-shadow {
+  box-shadow: 6px 6px 0px 0px rgba(56, 46, 0, 1);
+}
+
+.drip-bg {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 85%, 90% 95%, 80% 85%, 70% 100%, 60% 85%, 50% 95%, 40% 85%, 30% 100%, 20% 85%, 10% 95%, 0% 85%);
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 48
+}
+
+.material-symbols-outlined.filled {
+  font-variation-settings:
+  'FILL' 1,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 48
+}
+
+/* Scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Utility classes */
+.btn-primary {
+  @apply bg-primary hover:bg-primary-dim text-on-primary font-headline text-lg py-4 px-6 font-black uppercase tracking-tighter hover:translate-x-0.5 hover:translate-y-0.5 active:scale-95 transition-all border-2 border-on-background comic-shadow;
+}
+
+.btn-secondary {
+  @apply bg-surface-container-highest hover:bg-surface-container-high text-on-background font-headline text-lg py-4 px-6 font-black uppercase tracking-tighter hover:translate-x-0.5 hover:translate-y-0.5 active:scale-95 transition-all border-2 border-on-background comic-shadow;
+}
+
+.card {
+  @apply bg-surface-container-highest border-4 border-on-background p-4 comic-shadow;
+}
+
+.input-field {
+  @apply bg-surface-container-low border-b-4 border-on-background p-3 focus:ring-0 focus:border-primary font-bold w-full placeholder:opacity-40;
+}
